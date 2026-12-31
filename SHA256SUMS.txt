@@ -1,0 +1,3 @@
+6cf85ccf8e94c38b32e1bbc6cb63e51990836a8a262a1b088e14084bd2ade5b8  BeyondVI-Launcher-v1.0.0-x64-setup.exe
+6a8bd9782c43cc0bfcc1662ba8cd93a8b4c73b6fe67686cb437b8f022a86a443  BeyondVI-Launcher-v1.0.0-x64-setup.exe.sig
+9982be283000903f6eb1bdd95a0c8961f5d7d0e1bcf180dc5d610b6ebda5f7e7  latest.json
