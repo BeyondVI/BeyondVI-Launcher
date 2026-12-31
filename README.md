@@ -1,33 +1,59 @@
-BeyondVI Launcher v1.0.0
+# 🌴 BeyondVI Launcher
 
-The first official release of the BeyondVI Launcher.
+**GO BEYOND VANILLA.**
 
-Go Beyond Vanilla.
+The official BeyondVI Launcher — designed to make managing your immersion mods easier, faster and more convenient.
 
-Features
+## ✨ Features
 
-Modern BeyondVI interface with animated add-on cards
+- 🎨 Modern interface with animated add-on cards
+- 🧩 Integrated add-on management
+- 🎚️ Enable and disable individual add-ons
+- 📦 Main package installation and management
+- 🔄 Automatic launcher update checks
+- 🛡️ Cryptographically signed launcher updates
+- 💾 Automatic backups and rollback protection
+- 📂 Local ZIP preview and file verification
+- 🔒 Restricted access to private tester builds
+- 📝 Integrated release notes
+- ⚙️ BeyondVI Core compatibility checks
 
-Integrated add-on management
+## 📥 Installation
 
-Main installation and version selection
+1. Download the latest launcher from the [Releases](https://github.com/BeyondVI/BeyondVI-Launcher/releases) page.
+2. Run the setup file.
+3. Start the BeyondVI Launcher.
+4. Select your VISE installation directory.
+5. Install BeyondVI Main and manage your add-ons.
 
-GitHub release integration
+## 🧩 Included Add-ons
 
-Authorized access to private tester builds
+- 🍔 Hunger & Thirst
+- 🥃 Addiction
+- 🚑 Overdose
 
-Automatic launcher update checks
+More add-ons are planned for future releases.
 
-Cryptographically signed launcher updates
+## 🔐 Tester Access
 
-Backup and rollback protection
+Authorized testers can sign in with their GitHub account to access private pre-release builds directly through the launcher.
 
-Local ZIP preview and installation verification
+## 📝 Changelog
 
-BeyondVI Core v1.0.0 compatibility
+### v1.0.0
 
-Installation
+- RELEASE
 
-Download the Windows x64 setup file, install the launcher and select your VISE installation directory.
+## 🔗 Links
 
-Thank you for supporting BeyondVI.
+- [BeyondVI Project](https://github.com/BeyondVI/BeyondVI-Project-)
+- [Launcher Downloads](https://github.com/BeyondVI/BeyondVI-Launcher/releases)
+- [Report an Issue](https://github.com/BeyondVI/BeyondVI-Launcher/issues)
+
+## 💜 About BeyondVI
+
+BeyondVI focuses on expanding immersion through gameplay systems and configurable add-ons.
+
+Developed with passion for a more immersive experience.
+
+**BeyondVI — Go Beyond Vanilla.**
